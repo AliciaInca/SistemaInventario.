@@ -1,0 +1,20 @@
+{
+  "1": {
+    "id": "1",
+    "nombre": "Laptop Lenovo",
+    "precio": 2500.00,
+    "cantidad": 10
+  },
+  "2": {
+    "id": "2",
+    "nombre": "Mouse Logitech",
+    "precio": 25.50,
+    "cantidad": 50
+  },
+  "3": {
+    "id": "3",
+    "nombre": "Teclado Mecánico",
+    "precio": 75.99,
+    "cantidad": 30
+  }
+}
